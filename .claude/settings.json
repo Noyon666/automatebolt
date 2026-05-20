@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:growthflowline.com)",
+      "Bash(mv automatebolt-temp/* automatebolt/)",
+      "Bash(mv automatebolt-temp/.* automatebolt/)",
+      "Bash(rmdir automatebolt-temp *)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8123/)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code} size=%{size_download}\\\\n\" http://127.0.0.1:8123/css/site.css)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code} size=%{size_download}\\\\n\" http://127.0.0.1:8123/images/hero/hero-dashboard.jpg)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code} size=%{size_download}\\\\n\" http://127.0.0.1:8123/images/features/contacts.jpg)",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8123/)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"css=%{http_code}\\\\n\" http://127.0.0.1:8124/css/site.css)",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8124/css/site.css)",
+      "Bash(/usr/bin/curl -sL -A 'Mozilla/5.0 \\(X11; Linux x86_64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36' 'https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=900&q=85&auto=format&fit=crop' -o /home/laralink/www/automatebolt/public/images/features/automation.jpg)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8125/images/__TRACKED_VAR__)",
+      "Bash(/usr/bin/curl -sL -A 'Mozilla/5.0 \\(X11; Linux x86_64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36' 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&h=1250&q=85&auto=format&fit=crop&crop=center' -o /home/laralink/www/automatebolt/public/images/hero/hero-dashboard.jpg)",
+      "Bash(file /home/laralink/www/automatebolt/*.png)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8126/__TRACKED_VAR__)",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8126/)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"home=%{http_code} css=\" http://127.0.0.1:8127/)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8127/css/site.css)",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8127/css/site.css)",
+      "Bash(/usr/bin/curl -sL -A 'Mozilla/5.0 \\(X11; Linux x86_64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36' 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=2400&q=85&auto=format&fit=crop' -o /home/laralink/www/automatebolt/public/images/hero/hero-bg.jpg)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"home=%{http_code} bg=\" http://127.0.0.1:8128/)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8128/images/hero/hero-bg.jpg)",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8128/css/site.css)"
+    ]
+  }
+}
