@@ -12,19 +12,16 @@
 
     <p>We want every AutomateBolt customer to feel confident about subscribing. This Refund Policy explains when and how we issue refunds, credits, or cancellations for our subscription plans.</p>
 
-    <h2>1. The free trial</h2>
-    <p>Every new workspace can start with a 14-day free trial of the Growth plan with full functionality. No credit card is required to begin the trial, and your card is never charged automatically. You only pay once you actively choose a plan.</p>
-
-    <h2>2. Monthly subscriptions</h2>
+    <h2>1. Monthly subscriptions</h2>
     <p>Monthly Starter and Growth subscriptions can be cancelled any time from your workspace billing settings. Cancellation takes effect at the end of the current monthly cycle, and the remainder of that cycle is not refunded — you simply retain access until the period ends.</p>
 
-    <h2>3. Annual subscriptions — the 30-day promise</h2>
+    <h2>2. Annual subscriptions — the 30-day promise</h2>
     <p>If you upgrade to an annual Starter or Growth plan and decide within the first 30 days that AutomateBolt isn't right for your team, write to <a href="mailto:support@automatebolt.com">support@automatebolt.com</a> from a workspace admin email and we will refund the unused portion of the annual fee, prorated to the day you contact us. After 30 days, annual subscriptions are non-refundable but can be cancelled to prevent renewal.</p>
 
-    <h2>4. Enterprise agreements</h2>
+    <h2>3. Enterprise agreements</h2>
     <p>Refunds, credits, and termination rights for Enterprise customers are governed by the signed order form and master services agreement, which take precedence over this policy. Most Enterprise agreements include service-credit remedies tied to uptime SLAs rather than cash refunds.</p>
 
-    <h2>5. Overcharges &amp; billing errors</h2>
+    <h2>4. Overcharges &amp; billing errors</h2>
     <p>If you spot a charge that looks wrong — a duplicate, an incorrect seat count, or a charge after cancellation — contact us within 60 days at <a href="mailto:support@automatebolt.com">support@automatebolt.com</a>. We will investigate and, where the charge is found to be in error, refund the affected amount within ten business days.</p>
 
     <h2>6. Service interruptions</h2>

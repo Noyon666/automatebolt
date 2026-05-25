@@ -21,7 +21,7 @@
                 <div class="industry-body">
                     <span class="pill">SAAS &amp; TECH</span>
                     <h3>Growth-stage SaaS</h3>
-                    <p>Trial-to-paid conversion tracking, PLG signal scoring, expansion alerts, and renewal forecasts your CFO will trust.</p>
+                    <p>Conversion tracking, PLG signal scoring, expansion alerts, and renewal forecasts your CFO will trust.</p>
                 </div>
             </div>
             <div class="industry-card" id="realestate">

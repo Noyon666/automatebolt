@@ -14,7 +14,7 @@
                 <h1>Where customer relationships <span class="grad">become predictable revenue.</span></h1>
                 <p class="hero-lead">AutomateBolt unifies your pipeline, conversations, and customer data into one calm workspace — so your team stops chasing tabs and starts closing more deals, faster.</p>
                 <div class="cta-row">
-                    <a href="{{ route('contact') }}" class="btn btn--primary">Start 14-day free trial <span class="arrow">→</span></a>
+                    <a href="{{ route('contact') }}" class="btn btn--primary">Get started <span class="arrow">→</span></a>
                     <a href="{{ route('platform') }}" class="btn btn--ghost">Tour the platform</a>
                 </div>
                 <div class="hero-trust">
@@ -24,7 +24,7 @@
             </div>
 
             <div class="hero-visual">
-                <img src="{{ asset('images/hero/hero-dashboard.jpg') }}" alt="Modern team using AutomateBolt CRM">
+                <img src="{{ asset('images/hero/hero-dashboard.png') }}" alt="Modern team using AutomateBolt CRM">
                 <div class="hero-badge">
                     <span class="dot"></span>
                     <div>
@@ -220,7 +220,7 @@
                 <div class="industry-body">
                     <span class="pill">SaaS &amp; TECH</span>
                     <h3>Growth-stage SaaS</h3>
-                    <p>Trial conversions, expansion tracking, and renewal forecasts that PLG teams genuinely use.</p>
+                    <p>Conversion tracking, expansion alerts, and renewal forecasts that PLG teams genuinely use.</p>
                 </div>
             </div>
             <div class="industry-card">
@@ -323,11 +323,11 @@
 <section class="section">
     <div class="container">
         <div class="cta-banner">
-            <span class="eyebrow eyebrow--light">No credit card. Cancel anytime.</span>
+            <span class="eyebrow eyebrow--light">Cancel anytime.</span>
             <h2>Bring calm to your revenue team this week.</h2>
-            <p>Start a 14-day free trial — your data is yours, our team imports it for you, and your reps will thank you on day one.</p>
+            <p>Your data is yours, our team imports it for you, and your reps will thank you on day one.</p>
             <div class="cta-row cta-row--center">
-                <a href="{{ route('contact') }}" class="btn btn--primary">Start free trial <span class="arrow">→</span></a>
+                <a href="{{ route('contact') }}" class="btn btn--primary">Get started <span class="arrow">→</span></a>
                 <a href="{{ route('contact') }}" class="btn btn--outline-light">Book a 20-min demo</a>
             </div>
         </div>

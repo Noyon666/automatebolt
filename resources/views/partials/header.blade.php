@@ -18,8 +18,7 @@
             </ul>
 
             <div class="nav-cta">
-                <a href="{{ route('contact') }}" class="btn btn--ghost">Talk to sales</a>
-                <a href="{{ route('contact') }}" class="btn btn--primary">Start free trial <span class="arrow">→</span></a>
+                <a href="{{ route('contact') }}" class="btn btn--primary">Talk to sales <span class="arrow">→</span></a>
                 <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
             </div>
         </nav>

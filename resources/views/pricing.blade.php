@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Pricing — AutomateBolt CRM')
-@section('description', 'Transparent monthly pricing for AutomateBolt CRM. Start a 14-day free trial — no credit card required.')
+@section('description', 'Transparent monthly pricing for AutomateBolt CRM. Pay for seats, not surprises.')
 
 @section('content')
 
@@ -30,7 +30,7 @@
                     <li>Native iOS &amp; Android</li>
                     <li>Community support</li>
                 </ul>
-                <a href="{{ route('contact') }}" class="btn btn--ghost">Start free trial</a>
+                <a href="{{ route('contact') }}" class="btn btn--ghost">Get started</a>
             </div>
 
             <div class="price-card featured">
@@ -47,7 +47,7 @@
                     <li>Custom dashboards &amp; reports</li>
                     <li>Priority human support</li>
                 </ul>
-                <a href="{{ route('contact') }}" class="btn btn--primary">Start free trial <span class="arrow">→</span></a>
+                <a href="{{ route('contact') }}" class="btn btn--primary">Get started <span class="arrow">→</span></a>
             </div>
 
             <div class="price-card">
@@ -75,11 +75,10 @@
         <div class="section-head">
             <span class="eyebrow">What every plan includes</span>
             <h2>The baseline is generous on purpose.</h2>
-            <p class="lead">No paywalls hiding the features you assumed were standard. These ship with every AutomateBolt plan, including the free trial.</p>
+            <p class="lead">No paywalls hiding the features you assumed were standard. These ship with every AutomateBolt plan.</p>
         </div>
 
         <div class="workflow">
-            <div class="work-card"><h4>14-day free trial</h4><p>Full Growth-tier features. No credit card required, no auto-charge at the end.</p></div>
             <div class="work-card"><h4>White-glove import</h4><p>Our team imports your existing data from any CRM or spreadsheet, free, in the first week.</p></div>
             <div class="work-card"><h4>Open API &amp; webhooks</h4><p>Build, sync, and automate without paywalls. Same API our own product team uses.</p></div>
             <div class="work-card"><h4>SOC 2 &amp; GDPR</h4><p>Type II audited, encrypted in transit and at rest, with role-based access on every plan.</p></div>
@@ -95,8 +94,7 @@
         </div>
 
         <div class="faq-grid">
-            <details class="faq" open><summary>How long is the free trial?</summary><p>14 days of the full Growth plan with no credit card required. At the end of the trial your data stays — you simply choose a plan or downgrade to read-only.</p></details>
-            <details class="faq"><summary>Are there usage limits or hidden charges?</summary><p>No. Unlimited contacts, deals, and emails on every paid plan. The only thing you pay for is active seats.</p></details>
+            <details class="faq" open><summary>Are there usage limits or hidden charges?</summary><p>No. Unlimited contacts, deals, and emails on every paid plan. The only thing you pay for is active seats.</p></details>
             <details class="faq"><summary>Can I pay annually for a discount?</summary><p>Yes — annual billing comes with two months free. Enterprise customers can also align billing to their fiscal year.</p></details>
             <details class="faq"><summary>What happens to my data if I cancel?</summary><p>You can export everything in one click as CSV, JSON, or a backup archive. We delete your data on request within 30 days.</p></details>
             <details class="faq"><summary>Do you offer non-profit or startup pricing?</summary><p>Yes. Verified non-profits get 40% off, and YC / Techstars startups get six months of Growth free. Reach out and we'll get you set up.</p></details>
@@ -108,10 +106,10 @@
 <section class="section">
     <div class="container">
         <div class="cta-banner">
-            <h2>Try AutomateBolt free for 14 days.</h2>
-            <p>No credit card. Full feature access. Your team will know on day three whether it's the right fit.</p>
+            <h2>Get started with AutomateBolt today.</h2>
+            <p>Full feature access. Your team will know on day three whether it's the right fit.</p>
             <div class="cta-row cta-row--center">
-                <a href="{{ route('contact') }}" class="btn btn--primary">Start free trial <span class="arrow">→</span></a>
+                <a href="{{ route('contact') }}" class="btn btn--primary">Get started <span class="arrow">→</span></a>
                 <a href="{{ route('contact') }}" class="btn btn--outline-light">Book a demo</a>
             </div>
         </div>

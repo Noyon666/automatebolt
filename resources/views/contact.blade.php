@@ -9,7 +9,7 @@
     <div class="container">
         <span class="eyebrow eyebrow--orange">Get in touch</span>
         <h1>Tell us what you're solving. We'll help you solve it.</h1>
-        <p class="lead">Whether you're trialing AutomateBolt, scoping an enterprise rollout, or just want a second opinion on your CRM stack — we'd love to hear from you.</p>
+        <p class="lead">Whether you're evaluating AutomateBolt, scoping an enterprise rollout, or just want a second opinion on your CRM stack — we'd love to hear from you.</p>
     </div>
 </section>
 
@@ -92,7 +92,7 @@
                         <div class="field">
                             <label for="topic">I'd like to talk about</label>
                             <select id="topic">
-                                <option>Starting a free trial</option>
+                                <option>Getting started</option>
                                 <option>Booking a demo</option>
                                 <option>Pricing &amp; enterprise plans</option>
                                 <option>Partnership opportunity</option>
